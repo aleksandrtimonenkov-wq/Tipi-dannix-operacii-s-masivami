@@ -1,0 +1,10 @@
+<?php
+$languages = ["PHP", "JavaScript", "Python", "Java"];
+echo "Исходное количество: " . count($languages) . "\n"; // 4
+
+unset($languages[1]);
+echo "После удаления: " . count($languages) . "\n"; // 3
+
+foreach ($languages as $key => $lang) {
+    echo "Ключ: $key => Значение: $lang\n";
+}
