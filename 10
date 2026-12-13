@@ -1,0 +1,13 @@
+<?php
+$participants = ["Анна", "Олег", "Мария", "Иван", "Елена"];
+
+$shuffled = $participants;
+shuffle($shuffled);
+
+echo "Исходный список:\n";
+print_r($participants);
+
+echo "Перемешанный список:\n";
+print_r($shuffled);
+
+echo "Было: " . count($participants) . ", стало: " . count($shuffled) . "\n";
