@@ -1,0 +1,13 @@
+<?php
+$scores = ["Tom" => 4, "Alice" => 5, "Bob" => 3];
+
+// 1. По именам (по ключам)
+$byName = $scores;
+ksort($byName, SORT_STRING);
+
+// 2. По убыванию оценок (по значениям с сохранением ключей)
+$byScore = $scores;
+arsort($byScore, SORT_NUMERIC);
+
+print_r($byName);
+print_r($byScore);
