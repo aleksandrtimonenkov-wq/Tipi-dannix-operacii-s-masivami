@@ -1,0 +1,26 @@
+<?php
+$prices = ["Хлеб" => "50", "Сок" => "ошибка", "Молоко" => "90.5", "Чай" => 120];
+// Для проверки пустого результата можно протестировать: $prices = []; или $prices = ["Вода" => -10, "Сок" => "ошибка"];
+
+$validProducts = [];
+
+foreach ($prices as $name => $price) {
+    if (is_numeric($price)) {
+        $floatPrice = (float) $price;
+        if ($floatPrice > 0) { // Исключаем неположительные цены (<= 0)
+            $validProducts[$name] = $floatPrice;
+        }
+    }
+}
+
+asort($validProducts, SORT_NUMERIC);
+
+echo "Подходящих товаров: " . count($validProducts) . "\n";
+
+if (count($validProducts) > 0) {
+    foreach ($validProducts as $name => $price) {
+        echo "$name – $price\n";
+    }
+} else {
+    echo "Список подходящих товаров пуст.\n";
+}
