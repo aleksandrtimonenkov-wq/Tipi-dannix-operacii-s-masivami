@@ -1,0 +1,17 @@
+<?php
+$prices =;
+
+$ascPrices = $prices;
+sort($ascPrices, SORT_NUMERIC);
+
+$descPrices = $prices;
+rsort($descPrices, SORT_NUMERIC);
+
+echo "Исходный:\n";
+print_r($prices);
+
+echo "По возрастанию:\n";
+print_r($ascPrices);
+
+echo "По убыванию:\n";
+print_r($descPrices);
