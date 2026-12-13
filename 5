@@ -1,0 +1,18 @@
+<?php
+$values = ["100", "ошибка", 250, "75.5", null, -10];
+$sum = 0.0;
+
+foreach ($values as $value) {
+    if (!is_numeric($value)) {
+        continue;
+    }
+    
+    $num = (float) $value;
+    if ($num <= 0) {
+        continue;
+    }
+    
+    $sum += $num;
+}
+
+echo "Сумма положительных: " . $sum . "\n"; // Выведет: Сумма положительных: 425.5
