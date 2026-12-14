@@ -1,12 +1,12 @@
 <?php
 $quantity = "4";
-$price = "125.5"; // Для проверки ошибки замените на "дорого"
+$price = "125.5";
 
 if (is_numeric($quantity) && is_numeric($price)) {
     $qtyInt = (int) $quantity;
     $priceFloat = (float) $price;
     $total = $qtyInt * $priceFloat;
-    echo "Стоимость: " . $total . "\n"; // Выведет: Стоимость: 502
+    echo "Стоимость: " . $total . "\n";
 } else {
     echo "Ошибка: количество и цена должны быть числами.\n";
 }
